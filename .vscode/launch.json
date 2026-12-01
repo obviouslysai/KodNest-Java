@@ -6,6 +6,132 @@
   "configurations": [
     {
       "type": "java",
+      "name": "prgm4",
+      "request": "launch",
+      "mainClass": "BreakAndcontinue.prgm4",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "prgm3",
+      "request": "launch",
+      "mainClass": "BreakAndcontinue.prgm3",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "prgm2",
+      "request": "launch",
+      "mainClass": "BreakAndcontinue.prgm2",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "prgm1",
+      "request": "launch",
+      "mainClass": "BreakAndcontinue.prgm1",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "DoWhileLoop",
+      "request": "launch",
+      "mainClass": "Loops.DoWhileLoop",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "WhileLoop",
+      "request": "launch",
+      "mainClass": "Loops.WhileLoop",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "ForLoop",
+      "request": "launch",
+      "mainClass": "Loops.ForLoop",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "NumCompare",
+      "request": "launch",
+      "mainClass": "Terinary.NumCompare",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "LeapYear",
+      "request": "launch",
+      "mainClass": "Terinary.LeapYear",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "EmployeeBonus",
+      "request": "launch",
+      "mainClass": "Terinary.EmployeeBonus",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "ElectricityBill",
+      "request": "launch",
+      "mainClass": "Terinary.ElectricityBill",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "BigInThreeNum",
+      "request": "launch",
+      "mainClass": "Terinary.BigInThreeNum",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "LoginStatus",
+      "request": "launch",
+      "mainClass": "Terinary.LoginStatus",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "Discount",
+      "request": "launch",
+      "mainClass": "Terinary.Discount",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "Grade",
+      "request": "launch",
+      "mainClass": "Terinary.Grade",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "BiggerNum",
+      "request": "launch",
+      "mainClass": "Terinary.BiggerNum",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "VoteEligible",
+      "request": "launch",
+      "mainClass": "Terinary.VoteEligible",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "PassFail",
+      "request": "launch",
+      "mainClass": "Terinary.PassFail",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "EvenOdd",
       "request": "launch",
       "mainClass": "Terinary.EvenOdd",
