@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "BreakAtSeven",
+      "request": "launch",
+      "mainClass": "Loops.BreakAtSeven",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "MultipicationTable",
       "request": "launch",
       "mainClass": "Loops.MultipicationTable",
