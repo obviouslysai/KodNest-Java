@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "PrintReverse",
+      "request": "launch",
+      "mainClass": "Loops.PrintReverse",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "FactorOfThreeSkip",
       "request": "launch",
       "mainClass": "Loops.FactorOfThreeSkip",
