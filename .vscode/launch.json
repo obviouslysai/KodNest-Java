@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "EvenSkip",
+      "request": "launch",
+      "mainClass": "Loops.EvenSkip",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "prgm5",
       "request": "launch",
       "mainClass": "NestedLoop.prgm5",
