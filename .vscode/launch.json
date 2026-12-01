@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "prgm3",
+      "request": "launch",
+      "mainClass": "NestedLoop.prgm3",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "prgm2",
       "request": "launch",
       "mainClass": "NestedLoop.prgm2",
