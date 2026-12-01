@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "MultipicationTable",
+      "request": "launch",
+      "mainClass": "Loops.MultipicationTable",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "SumOfNnums",
       "request": "launch",
       "mainClass": "Loops.SumOfNnums",
