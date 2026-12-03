@@ -6,6 +6,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Demo4",
+      "request": "launch",
+      "mainClass": "ScannerOperations.Demo4",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "Demo3",
+      "request": "launch",
+      "mainClass": "ScannerOperations.Demo3",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "Demo2",
       "request": "launch",
       "mainClass": "ScannerOperations.Demo2",
