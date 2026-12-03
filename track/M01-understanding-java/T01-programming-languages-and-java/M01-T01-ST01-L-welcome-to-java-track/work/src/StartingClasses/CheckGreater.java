@@ -1,3 +1,5 @@
+package StartingClasses;
+
 public class CheckGreater {
     public static void main(String[] args) {
         int a = 20;

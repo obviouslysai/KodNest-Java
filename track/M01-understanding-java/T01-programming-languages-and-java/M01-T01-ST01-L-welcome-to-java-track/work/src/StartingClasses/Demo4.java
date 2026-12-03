@@ -1,3 +1,5 @@
+package StartingClasses;
+
 public class Demo4 {
     public static void main(String[] args) {
         double a = 38987.4737;

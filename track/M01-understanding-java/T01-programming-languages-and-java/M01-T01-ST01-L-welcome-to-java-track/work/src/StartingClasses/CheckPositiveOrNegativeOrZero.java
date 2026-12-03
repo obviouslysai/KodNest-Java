@@ -1,3 +1,5 @@
+package StartingClasses;
+
 public class CheckPositiveOrNegativeOrZero {
     public static void main(String[] args) {
         int num = -8;

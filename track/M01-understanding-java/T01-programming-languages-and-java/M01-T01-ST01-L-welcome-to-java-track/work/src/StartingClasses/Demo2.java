@@ -1,10 +1,12 @@
-public class Demo1 {
+package StartingClasses;
+
+public class Demo2 {
     public static void main(String[] args) {
-        byte a = 55;
-        short b;
+        int a = 98765;
+        double b;
         b = a;
         System.out.println(a);
         System.out.println(b);
-
     }
+
 }

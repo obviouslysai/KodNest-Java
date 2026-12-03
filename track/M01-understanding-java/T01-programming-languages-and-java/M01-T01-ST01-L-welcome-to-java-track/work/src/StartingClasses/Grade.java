@@ -1,3 +1,5 @@
+package StartingClasses;
+
 public class Grade {
     public static void main(String[] args) {
         int marks = 85;

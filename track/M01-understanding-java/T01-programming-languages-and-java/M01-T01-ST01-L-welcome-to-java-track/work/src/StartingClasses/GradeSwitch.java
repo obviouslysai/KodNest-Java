@@ -1,3 +1,5 @@
+package StartingClasses;
+
 public class GradeSwitch {
     public static void main(String[] args) {
         int num = 75;

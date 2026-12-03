@@ -1,3 +1,5 @@
+package StartingClasses;
+
 public class StudentDetails {
     public static void main(String[] args) {
         String studentName = "Sai";

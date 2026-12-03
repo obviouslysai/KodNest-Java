@@ -1,3 +1,5 @@
+package StartingClasses;
+
 public class CheckPositiveOrNegative {
     public static void main(String[] args) {
         int num = 88;
