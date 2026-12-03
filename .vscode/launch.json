@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Demo1",
+      "request": "launch",
+      "mainClass": "ScannerOperations.Demo1",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "BreakAtSeven",
       "request": "launch",
       "mainClass": "Loops.BreakAtSeven",
