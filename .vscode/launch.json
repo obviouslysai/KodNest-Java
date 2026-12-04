@@ -6,6 +6,27 @@
   "configurations": [
     {
       "type": "java",
+      "name": "NumberAndSpace",
+      "request": "launch",
+      "mainClass": "Patterns.NumberAndSpace",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "SpacesAndStars6",
+      "request": "launch",
+      "mainClass": "Patterns.SpacesAndStars6",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "SpacesAndStars5",
+      "request": "launch",
+      "mainClass": "Patterns.SpacesAndStars5",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "SpacesAndStars4",
       "request": "launch",
       "mainClass": "Patterns.SpacesAndStars4",
