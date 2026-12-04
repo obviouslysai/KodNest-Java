@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "SpacesAndStars",
+      "request": "launch",
+      "mainClass": "Patterns.SpacesAndStars",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "StarReverse",
       "request": "launch",
       "mainClass": "Patterns.StarReverse",
