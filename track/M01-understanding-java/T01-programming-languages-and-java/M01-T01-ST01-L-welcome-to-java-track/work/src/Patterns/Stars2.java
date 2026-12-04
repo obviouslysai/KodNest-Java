@@ -7,7 +7,7 @@ public class Stars2 {
                 System.out.print(" ");
             }
             for (int j = 1; j <= i * 2 - 1; j++) {
-                System.out.print("*");
+                System.out.print(j);
             }
             System.out.println();
         }
@@ -16,7 +16,7 @@ public class Stars2 {
                 System.out.print(" ");
             }
             for (int j = 1; j <= 2 * (5 - i + 1) - 1; j++) {
-                System.out.print("*");
+                System.out.print(j);
             }
             System.out.println();
         }
