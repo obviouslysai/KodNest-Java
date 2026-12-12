@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "CalculateApp",
+      "request": "launch",
+      "mainClass": "MethodOverload.CalculateApp",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "StudentApp",
       "request": "launch",
       "mainClass": "ThisKeyWord.StudentApp",
