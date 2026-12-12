@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "RestaurentApp",
+      "request": "launch",
+      "mainClass": "MethodOverload.RestaurentApp",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "CalculateApp",
       "request": "launch",
       "mainClass": "MethodOverload.CalculateApp",
