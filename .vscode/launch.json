@@ -6,6 +6,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "StudentApp",
+      "request": "launch",
+      "mainClass": "Tasks.StudentApp",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "HotelApp",
+      "request": "launch",
+      "mainClass": "Tasks.HotelApp",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "SpacesAndStars7",
       "request": "launch",
       "mainClass": "Patterns.SpacesAndStars7",
