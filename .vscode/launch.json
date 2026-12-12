@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "StudentApp",
+      "request": "launch",
+      "mainClass": "ThisKeyWord.StudentApp",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "prgm4",
       "request": "launch",
       "mainClass": "MethodsAndTypes.prgm4",
