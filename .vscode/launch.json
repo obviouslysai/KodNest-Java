@@ -6,6 +6,41 @@
   "configurations": [
     {
       "type": "java",
+      "name": "prgm4",
+      "request": "launch",
+      "mainClass": "MethodsAndTypes.prgm4",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "prgm3",
+      "request": "launch",
+      "mainClass": "MethodsAndTypes.prgm3",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "prgm2",
+      "request": "launch",
+      "mainClass": "MethodsAndTypes.prgm2",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "prgm1",
+      "request": "launch",
+      "mainClass": "MethodsAndTypes.prgm1",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "StudentApp",
+      "request": "launch",
+      "mainClass": "ClassAndMethods.StudentApp",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "StudentApp",
       "request": "launch",
       "mainClass": "Tasks.StudentApp",
