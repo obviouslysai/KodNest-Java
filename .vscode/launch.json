@@ -6,6 +6,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "StudentV3App",
+      "request": "launch",
+      "mainClass": "Constructors.StudentV3App",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
+      "name": "StudentV2App",
+      "request": "launch",
+      "mainClass": "Constructors.StudentV2App",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "StudentV1App",
       "request": "launch",
       "mainClass": "Constructors.StudentV1App",
