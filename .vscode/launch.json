@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "StudentV1App",
+      "request": "launch",
+      "mainClass": "Constructors.StudentV1App",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "BankApp",
       "request": "launch",
       "mainClass": "Tasks.BankApp",
