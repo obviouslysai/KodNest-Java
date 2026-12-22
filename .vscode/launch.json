@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "CalculatorApp",
+      "request": "launch",
+      "mainClass": "Projects1.CalculatorApp",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "BankAccount",
       "request": "launch",
       "mainClass": "Projects1.BankAccount",
