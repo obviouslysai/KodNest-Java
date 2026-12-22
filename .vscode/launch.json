@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "EmployeeManagement",
+      "request": "launch",
+      "mainClass": "Projects1.EmployeeManagement",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "StudentManagement",
       "request": "launch",
       "mainClass": "Projects1.StudentManagement",
