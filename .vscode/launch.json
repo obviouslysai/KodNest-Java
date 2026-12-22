@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "ProductBilling",
+      "request": "launch",
+      "mainClass": "Projects1.ProductBilling",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "MobileMangement",
       "request": "launch",
       "mainClass": "Projects1.MobileMangement",
