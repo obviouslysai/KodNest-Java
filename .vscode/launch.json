@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Hospital",
+      "request": "launch",
+      "mainClass": "Projects1.Hospital",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "ProductBilling",
       "request": "launch",
       "mainClass": "Projects1.ProductBilling",
