@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "ShippingCartApp",
+      "request": "launch",
+      "mainClass": "Projects1.ShippingCartApp",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "Hospital",
       "request": "launch",
       "mainClass": "Projects1.Hospital",
