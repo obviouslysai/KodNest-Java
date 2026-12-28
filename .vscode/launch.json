@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "prgm4",
+      "request": "launch",
+      "mainClass": "ArrayDay1.prgm4",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "prgm3",
       "request": "launch",
       "mainClass": "ArrayDay1.prgm3",
