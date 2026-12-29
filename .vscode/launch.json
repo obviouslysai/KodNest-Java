@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "DADS2",
+      "request": "launch",
+      "mainClass": "ArrayDay2.DADS2",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "TwoDArray",
       "request": "launch",
       "mainClass": "ArrayDay2.TwoDArray",
