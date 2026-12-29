@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "RevArray",
+      "request": "launch",
+      "mainClass": "ArrayDay2.RevArray",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "DADS2",
       "request": "launch",
       "mainClass": "ArrayDay2.DADS2",
