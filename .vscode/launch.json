@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "ThreeDArray",
+      "request": "launch",
+      "mainClass": "ArrayDay3.ThreeDArray",
+      "projectName": "KodNest-Java_f62338bb"
+    },
+    {
+      "type": "java",
       "name": "RevArray",
       "request": "launch",
       "mainClass": "ArrayDay2.RevArray",
